@@ -1,0 +1,242 @@
+{
+  "heading": "SE6POLYGONS",
+  "topics": [
+    {
+        "heading": "POLYGONS",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A triangle has 3 sides. Which of the following polygons has exactly double the number of sides?"],
+    "options": [
+      { "text": "Square" },
+      { "text": "Pentagon" },
+      { "text": "Hexagon" },
+      { "text": "Octagon" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["A teacher arranges 9 chairs in a closed figure. If each chair represents one side, what polygon does it form?"],
+    "options": [
+      { "text": "Heptagon" },
+      { "text": "Nonagon" },
+      { "text": "Decagon" },
+      { "text": "Octagon" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following is a polygon with exactly 4 sides?"],
+    "options": [
+      { "text": "Quadrilateral" },
+      { "text": "Pentagon" },
+      { "text": "Hexagon" },
+      { "text": "Triangle" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is the name of a polygon with 11 sides?"],
+    "options": [
+      { "text": "Undecagon" },
+      { "text": "Decagon" },
+      { "text": "Dodecagon" },
+      { "text": "Nonagon" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Zayn draws a shape with 10 straight, connected lines that meet at corners. What type of shape is this?"],
+    "options": [
+      { "text": "Not a polygon" },
+      { "text": "Irregular circle" },
+      { "text": "Decagon" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Find the angle labelled z in the triangle given below:"],
+    "options": [
+      { "text": "122°" },
+      { "text": "57°" },
+      { "text": "98°" },
+      { "text": "58°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["A quadrilateral has two right angles and the third angle measures 100°. Find the fourth angle."],
+    "options": [
+      { "text": "80°" },
+      { "text": "85°" },
+      { "text": "90°" },
+      { "text": "95°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["The sum of the interior angles of an irregular hexagon is:"],
+    "options": [
+      { "text": "540°" },
+      { "text": "720°" },
+      { "text": "900°" },
+      { "text": "1080°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Determine the number of sides a polygon has if the sum of its interior angles is 1440 degrees?"],
+    "options": [
+      { "text": "8" },
+      { "text": "12" },
+      { "text": "10" },
+      { "text": "14" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["An irregular pentagon has four interior angles measuring 90°, 120°, 110°, and 80°. Find the measure of the missing angle."],
+    "options": [
+      { "text": "120°" },
+      { "text": "130°" },
+      { "text": "140°" },
+      { "text": "150°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["If the measure of b is equal to c and the measure of the rest of the angles is 580 degrees, what is the value of b?"],
+    "options": [
+      { "text": "50°" },
+      { "text": "70°" },
+      { "text": "90°" },
+      { "text": "85°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Find the angle labelled z."],
+    "options": [
+      { "text": "29°" },
+      { "text": "41°" },
+      { "text": "70°" },
+      { "text": "40°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["Find the angle labelled z."],
+    "options": [
+      { "text": "20°" },
+      { "text": "31°" },
+      { "text": "51°" },
+      { "text": "129°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["Write an equation involving m and use it to find the size of each angle in the following triangle:"],
+    "options": [
+      { "text": "40°, 50°, 90°" },
+      { "text": "45°, 65°, 70°" },
+      { "text": "60°, 50°, 70°" },
+      { "text": "55°, 65°, 60°" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["Write an equation involving m and use it to find the size of each angle in the following triangle:"],
+    "options": [
+      { "text": "50°, 55°, 75°" },
+      { "text": "40°, 65°, 75°" },
+      { "text": "60°, 50°, 70°" },
+      { "text": "45°, 65°, 70°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["In a triangle, the ratio of the angles is 4 : 5 : 9. What is the measure of the largest angle?"],
+    "options": [
+      { "text": "81°" },
+      { "text": "92°" },
+      { "text": "100°" },
+      { "text": "120°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["In a hexagon, two of the angles are equal and each is three times the size of the smallest angle. The remaining three angles are equal to each other and measure 170° each. What is the size of the smallest angle?"],
+    "options": [
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" },
+      { "text": "60°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["In a triangle, the ratio of the three angles is 3:4:5. What is the measure of the largest angle?"],
+    "options": [
+      { "text": "60°" },
+      { "text": "45°" },
+      { "text": "75°" },
+      { "text": "85°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which of the following is the closest value of x."],
+    "options": [
+      { "text": "20°" },
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["Find x in the given regular polygon."],
+    "options": [
+      { "text": "120°" },
+      { "text": "135°" },
+      { "text": "140°" },
+      { "text": "145°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/8.png"
+  }
+]
+
+
+
+
+      }
+  ]
+}
